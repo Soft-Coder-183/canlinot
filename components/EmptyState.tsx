@@ -27,7 +27,7 @@ export default function EmptyState() {
         <span className="mx-auto mb-5 flex h-14 w-14 items-center justify-center rounded-2xl bg-[#f4eefa] text-[#5B2D82]">
           <SparkIcon width={26} height={26} />
         </span>
-        <h1 className="text-[25px] font-semibold tracking-tight">CanlıNot’a hoş geldin</h1>
+        <h1 className="text-[25px] font-semibold tracking-tight">CanlıNote’a hoş geldin</h1>
         <p className="mx-auto mt-2 max-w-sm text-[14px] leading-relaxed text-neutral-500">
           Ders materyallerini yükle, sana özel animasyonlu ve düzenlenebilir bir çalışma
           kağıdı çıkaralım.

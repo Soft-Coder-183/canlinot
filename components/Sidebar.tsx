@@ -60,7 +60,7 @@ export default function Sidebar({
             <span className="flex h-8 w-8 items-center justify-center rounded-xl bg-[#5B2D82] text-white">
               <SparkIcon width={17} height={17} />
             </span>
-            <span className="text-[15px] font-semibold tracking-tight">CanlıNot</span>
+            <span className="text-[15px] font-semibold tracking-tight">CanlıNote</span>
           </div>
           <button
             onClick={onClose}

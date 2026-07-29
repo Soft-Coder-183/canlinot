@@ -12,7 +12,7 @@ import {
 import type { Block, Note } from "./types";
 import { SAMPLE_NOTES } from "./mock-data";
 
-const STORAGE_KEY = "canlinot:v1";
+const STORAGE_KEY = "canlinote:v1";
 
 type View = "note" | "new";
 

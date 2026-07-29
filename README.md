@@ -1,4 +1,4 @@
-# CanlıNot — arayüz prototipi
+# CanlıNote — arayüz prototipi
 
 Öğrenciler ders materyallerini yükler, yapay zekâ bunlardan **animasyonlu ve
 düzenlenebilir bir çalışma kağıdı** üretir. Bu depo o ürünün **ön yüz
@@ -103,7 +103,7 @@ lib/
 ```
 
 Kayıtlı veriyi tamamen temizlemek için tarayıcı konsolunda:
-`localStorage.removeItem("canlinot:v1")`.
+`localStorage.removeItem("canlinote:v1")`.
 
 ## Bilinçli sınırlar
 

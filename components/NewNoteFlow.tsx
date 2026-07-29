@@ -35,7 +35,7 @@ export default function NewNoteFlow() {
             Yeni çalışma kağıdı
           </h1>
           <p className="mt-1.5 text-[13.5px] text-neutral-500">
-            Materyallerini yükle, anlatım tarzını seç — gerisini CanlıNot halleder.
+            Materyallerini yükle, anlatım tarzını seç — gerisini CanlıNote halleder.
           </p>
         </div>
 
@@ -72,7 +72,7 @@ export default function NewNoteFlow() {
           <div className="cn-fade-up">
             <h2 className="mb-1 text-[16px] font-semibold">Kaynaklarını ekle</h2>
             <p className="mb-4 text-[13px] text-neutral-500">
-              Her tür kaynağı kendi sekmesine bırak — CanlıNot hangisinin ne olduğunu bilirse
+              Her tür kaynağı kendi sekmesine bırak — CanlıNote hangisinin ne olduğunu bilirse
               daha isabetli üretir.
             </p>
             <SourcePanel sources={sources} onChange={setSources} />

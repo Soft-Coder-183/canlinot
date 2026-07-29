@@ -17,7 +17,7 @@ export default function Home() {
   if (!hydrated) {
     return (
       <div className="flex h-screen items-center justify-center text-[13px] text-neutral-400">
-        CanlıNot yükleniyor…
+        CanlıNote yükleniyor…
       </div>
     );
   }
@@ -39,7 +39,7 @@ export default function Home() {
             <span className="flex h-6 w-6 items-center justify-center rounded-lg bg-[#5B2D82] text-white">
               <SparkIcon width={13} height={13} />
             </span>
-            CanlıNot
+            CanlıNote
           </span>
         </div>
 

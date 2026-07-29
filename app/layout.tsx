@@ -9,7 +9,7 @@ const inter = Inter({
 });
 
 export const metadata: Metadata = {
-  title: "CanlıNot — AI çalışma kağıdı",
+  title: "CanlıNote — AI çalışma kağıdı",
   description:
     "Ders materyallerini yükle, animasyonlu ve düzenlenebilir bir çalışma kağıdı al.",
 };
